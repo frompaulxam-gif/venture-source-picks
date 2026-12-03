@@ -1,0 +1,243 @@
+{
+ "title": "Venture Archives",
+ "subtitle": "Pick 4",
+ "ratio": "0.5625",
+ "groups": {
+  "couple": "Couple at the car",
+  "shirt": "Shirt details",
+  "fit": "Shirt fit",
+  "car": "Range Rover details"
+ },
+ "order": [
+  "couple",
+  "shirt",
+  "fit",
+  "car"
+ ],
+ "items": [
+  {
+   "title": "Priority shot",
+   "meta": [
+    "01 \u00b7 3.2 s"
+   ],
+   "short": "01",
+   "id": "rover-039",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.2,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Wide at the open door",
+   "meta": [
+    "02 \u00b7 3.4 s"
+   ],
+   "short": "02",
+   "id": "rover-036",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.4,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Two shirts, closer view",
+   "meta": [
+    "03 \u00b7 3.4 s"
+   ],
+   "short": "03",
+   "id": "rover-038",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.4,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Side angle by the door",
+   "meta": [
+    "04 \u00b7 3.4 s"
+   ],
+   "short": "04",
+   "id": "rover-040",
+   "group": "couple",
+   "kind": "video",
+   "dur": 3.4,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Placket, embroidery and hands",
+   "meta": [
+    "05 \u00b7 3.3 s"
+   ],
+   "short": "05",
+   "id": "rover-028",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.27,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "From collar to cuff",
+   "meta": [
+    "06 \u00b7 3.3 s"
+   ],
+   "short": "06",
+   "id": "rover-005",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.27,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Collar adjustment",
+   "meta": [
+    "07 \u00b7 3.5 s"
+   ],
+   "short": "07",
+   "id": "rover-029",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.47,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Sleeves and sunglasses",
+   "meta": [
+    "08 \u00b7 3.3 s"
+   ],
+   "short": "08",
+   "id": "rover-031",
+   "group": "shirt",
+   "kind": "video",
+   "dur": 3.27,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her full fit by the door",
+   "meta": [
+    "09 \u00b7 3.4 s"
+   ],
+   "short": "09",
+   "id": "rover-002",
+   "group": "fit",
+   "kind": "video",
+   "dur": 3.37,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Her open shirt and sleeve",
+   "meta": [
+    "10 \u00b7 3.2 s"
+   ],
+   "short": "10",
+   "id": "rover-006",
+   "group": "fit",
+   "kind": "video",
+   "dur": 3.2,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His straight-on fit",
+   "meta": [
+    "11 \u00b7 3.2 s"
+   ],
+   "short": "11",
+   "id": "rover-034",
+   "group": "fit",
+   "kind": "video",
+   "dur": 3.2,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "His side profile at the door",
+   "meta": [
+    "12 \u00b7 3.2 s"
+   ],
+   "short": "12",
+   "id": "rover-035",
+   "group": "fit",
+   "kind": "video",
+   "dur": 3.2,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Rear wheel and reflections",
+   "meta": [
+    "13 \u00b7 3.3 s"
+   ],
+   "short": "13",
+   "id": "rover-010",
+   "group": "car",
+   "kind": "video",
+   "dur": 3.3,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch opening from the side",
+   "meta": [
+    "14 \u00b7 3.3 s"
+   ],
+   "short": "14",
+   "id": "rover-013",
+   "group": "car",
+   "kind": "video",
+   "dur": 3.3,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Rear hatch and tail lamps",
+   "meta": [
+    "15 \u00b7 3.4 s"
+   ],
+   "short": "15",
+   "id": "rover-014",
+   "group": "car",
+   "kind": "video",
+   "dur": 3.37,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "title": "Hatch closing and rear profile",
+   "meta": [
+    "16 \u00b7 3.3 s"
+   ],
+   "short": "16",
+   "id": "rover-017",
+   "group": "car",
+   "kind": "video",
+   "dur": 3.3,
+   "audio": false,
+   "w": 1080,
+   "h": 1920
+  }
+ ]
+}
